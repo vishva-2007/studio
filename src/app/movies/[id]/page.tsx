@@ -25,6 +25,10 @@ const movieHints: Record<string, string> = {
   '6': 'animated forest',
   '7': 'crime mystery',
   '8': 'haunted house',
+  '9': 'ancient warrior',
+  '10': 'cyberpunk city',
+  '11': 'family campfire',
+  '12': 'nature landscape',
 }
 
 export default function MovieBookingPage() {
