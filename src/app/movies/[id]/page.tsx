@@ -17,7 +17,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 const TICKET_PRICE = 12;
 
 const movieHints: Record<string, string> = {
-  '1': 'sci-fi spaceship',
+  '1': 'superhero space',
   '2': 'fantasy sorceress',
   '3': 'underwater city',
   '4': 'paris romance',

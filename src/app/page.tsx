@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
 const movieHints: Record<string, string> = {
-  '1': 'sci-fi spaceship',
+  '1': 'superhero space',
   '2': 'fantasy sorceress',
   '3': 'underwater city',
   '4': 'paris romance',

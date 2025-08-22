@@ -5,7 +5,7 @@ export const movies: Movie[] = [
     id: '1',
     title: 'Galaxy Runners',
     description: 'In a distant future, a group of rebels pilots the fastest ship in the galaxy, evading an evil empire and delivering hope to the outer rims.',
-    posterUrl: 'https://placehold.co/500x750/2a0d45/ffffff.png',
+    posterUrl: 'https://placehold.co/500x750/9b2c2c/ffffff.png',
     rating: 8.5,
     genres: ['Sci-Fi', 'Adventure', 'Action'],
     duration: 142,
