@@ -21,6 +21,10 @@ const movieHints: Record<string, string> = {
   '2': 'fantasy sorceress',
   '3': 'underwater city',
   '4': 'paris romance',
+  '5': 'space comedy',
+  '6': 'animated forest',
+  '7': 'crime mystery',
+  '8': 'haunted house',
 }
 
 export default function MovieBookingPage() {
