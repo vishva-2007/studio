@@ -6,6 +6,13 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
+const movieHints: Record<string, string> = {
+  '1': 'sci-fi spaceship',
+  '2': 'fantasy sorceress',
+  '3': 'underwater city',
+  '4': 'paris romance',
+}
+
 export default function Home() {
   return (
     <div className="container mx-auto px-4 py-8">
@@ -20,7 +27,7 @@ export default function Home() {
                 width={500}
                 height={750}
                 className="w-full h-auto object-cover aspect-[2/3]"
-                data-ai-hint="movie poster"
+                data-ai-hint={movieHints[movie.id] || "movie poster"}
               />
             </CardHeader>
             <CardContent className="p-4 flex-grow">

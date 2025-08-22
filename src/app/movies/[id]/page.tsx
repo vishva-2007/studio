@@ -16,6 +16,13 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 const TICKET_PRICE = 12;
 
+const movieHints: Record<string, string> = {
+  '1': 'sci-fi spaceship',
+  '2': 'fantasy sorceress',
+  '3': 'underwater city',
+  '4': 'paris romance',
+}
+
 export default function MovieBookingPage() {
   const router = useRouter();
   const params = useParams();
@@ -99,7 +106,7 @@ export default function MovieBookingPage() {
               width={500}
               height={750}
               className="w-full h-auto object-cover"
-              data-ai-hint="movie poster"
+              data-ai-hint={movieHints[movie.id] || "movie poster"}
             />
           </Card>
         </div>
